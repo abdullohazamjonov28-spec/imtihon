@@ -1,0 +1,62 @@
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button {
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  border-radius: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  background-color: #0f0f0f;
+}
+
+.container {
+  max-width: 1598px;
+  margin: 0 auto;
+
+  border: 1px solid red;
+  background: blue;
+
+  @include laptop() {
+    max-width: 1280px;
+    background: red;
+  }
+
+  @include mobile() {
+    max-width: 768px;
+    padding: 16px;
+    background: green;
+  }
+}
+
+p {
+  color: $secondary-color;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+button {
+  color: $primary-color;
+}
